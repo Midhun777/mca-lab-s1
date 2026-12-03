@@ -2,18 +2,21 @@
 
 This folder contains Python lab programs for MCA Semester 1.
 
-## Programs added
+## Record experiments
 
-1. `32_rectangle_class.py` – Rectangle class with area, perimeter, and area comparison.
-2. `33_bank_account.py` – Bank account class with deposit, withdrawal, and display methods.
-3. `34_rectangle_operator_overloading.py` – Rectangle class using private attributes and the less-than (`<`) operator to compare areas.
+- `31_builtin_packages.py` – Built-in packages.
+- `32_packages_and_subpackages.py` – Graphics package and 3D sub-package (circle, rectangle, cuboid and sphere).
+
+## Additional class programs
+
+- `33_rectangle_class.py` – Rectangle class with area, perimeter and area comparison.
+- `34_bank_account.py` – Bank account class with deposit, withdrawal and display methods.
+- `35_rectangle_operator_overloading.py` – Private Rectangle attributes and overloading the less-than (`<`) operator.
 
 ## Run a program
 
-Open a terminal in this folder and run:
+Open a terminal in this folder and run, for example:
 
 ```bash
-python 32_rectangle_class.py
+python 33_rectangle_class.py
 ```
-
-Replace the filename to run another program.
